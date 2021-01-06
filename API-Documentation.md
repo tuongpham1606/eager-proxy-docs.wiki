@@ -4,21 +4,21 @@
 * Method: GET
 
 ### 2. Thay đổi ip theo port
-* URL: [host]:[port]/api/v1/proxy/change-ip?proxy=[proxy port]
+* URL: [host]:[port]/reset?proxy=[proxy port]
 * Method: GET | POST
-* Ví dụ: http://192.168.10.111/api/v1/proxy/change-ip?proxy=4000
+* Ví dụ: http://192.168.10.111/reset?proxy=4000
 
 ### 2. Thay đổi ip theo theo proxy
 
-* URL: [host]:[port]/api/v1/proxy/reset?proxy=[proxy ip:port]
+* URL: [host]:[port]/reset?proxy=[proxy ip:port]
 * Method: GET/POST
-* Ví dụ: http://192.168.10.111/api/v1/proxy/reset?proxy=192.168.10.111:4000
+* Ví dụ: http://192.168.10.111/reset?proxy=192.168.10.111:4000
 
 ### 3. Thay đổi ip của tất cả dcom
 
-* URL: [host]:[post]/api/v1/proxy/reset-all
+* URL: [host]:[post]/reset/all
 * Method: GET | POST
-* Ví dụ: http://192.168.10.111/api/v1/proxy/reset-all
+* Ví dụ: http://192.168.10.111/reset/all
 
 ## API version 1.0
 
