@@ -28,9 +28,9 @@
 
 ### 2. Thay đổi ip theo theo dcom id
 
-* URL: [host]:[port]/api/v1/proxy/id/{id}/reset
+* URL: [host]:[port]/reset/id/{id}
 * Method: GET | POST
-* Ví dụ: http://192.168.10.111/api/v1/proxy/id/eth1/reset
+* Ví dụ: http://192.168.10.111/reset/id/eth1
 
 ### 3. Reboot dcom
 * URL: [host]:[port]/api/v1/{dongle id}/reboot
