@@ -8,13 +8,13 @@
 * Method: GET | POST
 * Ví dụ: http://192.168.10.111/reset?proxy=4000
 
-### 2. Thay đổi ip theo theo proxy
+### 3. Thay đổi ip theo theo proxy
 
 * URL: [host]:[port]/reset?proxy=[proxy ip:port]
 * Method: GET/POST
 * Ví dụ: http://192.168.10.111/reset?proxy=192.168.10.111:4000
 
-### 3. Thay đổi ip của tất cả dcom
+### 4. Thay đổi ip của tất cả dcom
 
 * URL: [host]:[post]/reset/all
 * Method: GET | POST
