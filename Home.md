@@ -1,7 +1,7 @@
 # API Documentation
 Xem chi tiết API [tại đây](https://github.com/tuongpham1606/eager-proxy-docs/wiki/API-Documentation)
 
-# Release node
+# Release note
 ### Version 1.2
 - Tối ưu thời gian phân giải IPv6
 - Thêm API change IP
