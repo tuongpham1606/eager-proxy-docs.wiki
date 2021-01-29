@@ -25,8 +25,7 @@
 * URL: [host]:[post]/status?proxy=[proxy ip:port]
 * Method: GET
 * Ví dụ: http://192.168.10.111:6868/status?proxy=192.168.10.111:4000
-* Response: 
-- {status: true} if usb ready
+* Response: {status: true} if dcom is ready
 
 
 ## API version 1.0
