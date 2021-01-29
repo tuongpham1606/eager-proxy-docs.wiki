@@ -18,7 +18,7 @@
 
 * URL: [host]:[post]/reset/all
 * Method: GET | POST
-* Ví dụ: http://192.168.10.111:6868/reset/all
+* Ví dụ: http://192.168.10.111:6868/reset_all
 
 ## API version 1.0
 
