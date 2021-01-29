@@ -16,7 +16,7 @@
 
 ### 4. Thay đổi ip của tất cả dcom
 
-* URL: [host]:[post]/reset/all
+* URL: [host]:[post]/reset_all
 * Method: GET | POST
 * Ví dụ: http://192.168.10.111:6868/reset_all
 
