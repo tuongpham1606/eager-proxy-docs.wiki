@@ -20,6 +20,15 @@
 * Method: GET | POST
 * Ví dụ: http://192.168.10.111:6868/reset_all
 
+### 5. Kiểm tra trạng thái dcom
+
+* URL: [host]:[post]/status?proxy=[proxy ip:port]
+* Method: GET
+* Ví dụ: http://192.168.10.111:6868/status?proxy=192.168.10.111:4000
+* Response: 
+- {status: true} if usb ready
+
+
 ## API version 1.0
 
 ### 1. Lấy danh sách dcom 
