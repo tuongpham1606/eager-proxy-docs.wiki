@@ -3,6 +3,9 @@ Xem chi tiết API [tại đây](https://github.com/tuongpham1606/eager-proxy-do
 
 # Release note
 ### Version 1.4
+- Thêm API lấy public ip của từng dcom
+- Buff performance
+### Version 1.4
 - Hỗ trợ dcom Huawei K4203, OLAX U80
 
 ### Version 1.3
