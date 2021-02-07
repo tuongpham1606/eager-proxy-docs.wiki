@@ -1,3 +1,8 @@
+## API version 1.5 (Bổ sung thêm các API)
+### 1. Lấy public IP của từng proxy
+* URL: [host]:[port]/proxy/public_ip?proxy=[proxy ip:port]
+* Method: GET
+
 ## API version 1.2 (Bổ sung thêm các API)
 ### 1. Lấy danh sách dcom 
 * URL: [host]:[port]/api/v1/dongles/all
