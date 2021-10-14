@@ -2,9 +2,20 @@
 Xem chi tiết API [tại đây](https://github.com/tuongpham1606/eager-proxy-docs/wiki/API-Documentation)
 
 # Release note
-### Version 1.4
+### Version 2.0
+- Tối ưu performance
+- Thay đổi giao diện mới
+- Share proxy
+- Cấu hình whitelist IP Address
+- Cấu hình cho phép chặn/mở website
+- Fix lỗi nhận sai dcom
+### Version 1.8
+- Tối ưu performance
+- Sửa lỗi mất kết nối IPv6
+- Thêm xác thực proxy
+### Version 1.5
 - Thêm API lấy public ip của từng dcom
-- Buff performance
+- Tối ưu performance
 ### Version 1.4
 - Hỗ trợ dcom Huawei K4203, OLAX U80
 
