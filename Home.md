@@ -9,6 +9,7 @@ Xem chi tiết API [tại đây](https://github.com/tuongpham1606/eager-proxy-do
 - Cấu hình whitelist IP Address
 - Cấu hình cho phép chặn/mở website
 - Fix lỗi nhận sai dcom
+- Lưu cấu hình dcom
 ### Version 1.8
 - Tối ưu performance
 - Sửa lỗi mất kết nối IPv6
