@@ -32,7 +32,7 @@ Xem chi tiết API [tại đây](https://github.com/tuongpham1606/eager-proxy-do
 - Support IP v4
 - Support HTTP/SOCKs
 - Cấu hình dải port
-- Cấu hình lịc tự động reset dcom
+- Cấu hình lịch tự động reset dcom
 
 
 
