@@ -46,5 +46,5 @@
 * Ví dụ: http://192.168.10.111:6868/reset/id/eth1
 
 ### 3. Reboot dcom
-* URL: [host]:[port]/api/v1/{dongle id}/reboot
+* URL: [host]:[port]/api/v1/dongles/{dongle id}/reboot
 * Method: GET | POST
